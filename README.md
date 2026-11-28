@@ -11,6 +11,8 @@ A manufacturing ICT operations console for a fictional plant, Northridge Process
 
 Live demo: [plantgrid.tanuisila.dev](https://plantgrid.tanuisila.dev)
 
+![PlantGrid dashboard for the Northridge Processing demo, signed in as the system administrator](docs/dashboard.png)
+
 ## Table of Contents
 
 - [About](#about)
